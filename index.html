@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=initial-scale=1">
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+</head>
+
+<body>
+
+    <div class="flex justify-between border border-gray-400 px-4">
+        <div class="hidden lg:flex">
+            <a class="border border-gray-300 text-green-500 font-bold p-3" href="#">Популярные</a>
+            <a class="p-3" href="#">Зарубежные</a>
+            <a class="p-3" href="#">Российские</a>
+            <a class="p-3" href="#">Новые</a>
+        </div>
+
+        <!--Гамбургер-->
+        <details class="lg:hidden p-2">
+            <summary class="block text-2xl">&#9776;</summary>
+            <div class="flex flex-col">
+                <a class="text-green-500 font-bold p-2" href="#">Популярные</a>
+                <a class="p-3" href="#">Зарубежные</a>
+                <a class="p-3" href="#">Российские</a>
+                <a class="p-3" href="#">Новые</a>
+            </div>
+        </details>
+
+        <div class="flex items-center py-3">
+            <input class="border border-gray-400" type="text" placeholder="Поиск">
+        </div>
+    </div>
+
+
+
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 lg:grid-rows-2 lg:grid-flow-col lg:h-[500px] mx-1">
+
+    <img class="w-full h-auto lg:h-full lg:row-span-2"
+         src="images/img1.jpeg" alt="img">
+
+    <img class="w-full h-auto lg:h-full"
+         src="images/img2.jpeg" alt="img">
+
+    <img class="w-full h-auto lg:h-full"
+         src="images/img3.jpeg" alt="img">
+
+    <img class="w-full h-auto lg:h-full"
+         src="images/img4.jpeg" alt="img">
+
+    <img class="w-full h-auto lg:h-full"
+         src="images/img5.jpeg" alt="img">
+
+    <img class="w-full h-auto lg:h-full lg:row-span-2"
+         src="images/img6.jpeg" alt="img">
+
+</div>
+    
+
+    <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 text-center my-2">
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img7.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Сопрано</div>
+            <div>История босса<a href="#">..</a>.</div>
+        </div>
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img8.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Ходячие мертвецы</div>
+            <div>Драма о группе выживших<a href="#">..</a>.</div>
+        </div>
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img9.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Эйфория</div>
+            <div>Провокационная подростковая<a href="#">..</a>.</div>
+        </div>
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img10.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Дом дракона</div>
+            <div>Эпическое фэнтези<a href="#">..</a>.</div>
+        </div>
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img11.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Чернобыль</div>
+            <div>Напряжённая историческая<a href="#">..</a>.</div>
+        </div>
+
+        <div class="p-2">
+            <div class="w-[65px] h-[65px] mx-auto">
+                <img class="w-full h-full rounded-full " src="images/img12.jpeg" alt="img">
+            </div>
+
+            <div class="font-bold">Halo</div>
+            <div>Научно-фантастический<a href="#">..</a>.</div>
+        </div>
+
+    </div>
+
+
+    <div class="border border-gray-400 p-2 mx-2">
+        <div class="text-center font-bold text-xl my-2">
+            Популярные сериалы
+        </div>
+
+        <div class="my-2">
+            В этом разделе собраны самые обсуждаемые фильмы и сериалы, которые прямо сейчас бьют рекорды просмотров по всему миру. 
+            Мы регулярно обновляем подборку на основе зрительских оценок и мировых трендов, объединяя громкие премьеры, кассовые блокбастеры и культовую классику. 
+            Выбирайте проверенные хиты для отличного вечера и будьте в курсе главных событий индустрии кино.
+        </div>
+
+        <div class="text-right">
+            <input class="bg-blue-500 text-white rounded-lg px-2" type="button" value="Подробнее">
+        </div>
+    </div>
+
+
+    <div class="grid grid-cols-1 lg:grid-cols-2 mt-2">
+
+        <div class="grid grid-col-1 sm:grid-cols-4 p-2">
+            <div class="text-center">
+                <img class="w-full h-full" src="images/img1.jpeg" alt="img"> 
+            </div>
+
+            <div class="sm:col-span-3 p-2">
+                <div class="font-bold text-xl">
+                    Во все тяжкие
+                </div>
+
+                <div class="my-2">
+                    Школьный учитель химии Уолтер Уайт узнаёт, что болен раком лёгких. Учитывая сложное финансовое состояние дел семьи, а также перспективы,
+                    Уолтер решает заняться изготовлением метамфетамина. Для этого он привлекает своего бывшего ученика Джесси Пинкмана, когда-то исключённого из школы 
+                    при активном содействии Уайта. Пинкман сам занимался варкой мета, но накануне, в ходе рейда УБН, он лишился подельника и лаборатории.
+                </div>
+
+                <input class="bg-blue-500 text-white rounded-lg px-2" type="button" value="Подробнее">
+            </div>
+        </div>
+
+        <div class="grid grid-col-1 sm:grid-cols-4 p-2">
+            <div class="text-center">
+                <img class="w-full h-full" src="images/img2.jpeg" alt="img"> 
+            </div>
+
+            <div class="sm:col-span-3 p-2">
+                <div class="font-bold text-xl">
+                    Игра престолов
+                </div>
+
+                <div class="my-2">
+                    К концу подходит время благоденствия, и лето, длившееся почти десятилетие, угасает. Вокруг средоточия власти Семи королевств, 
+                    Железного трона, зреет заговор, и в это непростое время король решает искать поддержки у друга юности Эддарда Старка. В мире, где все — от короля до наемника — рвутся к власти, 
+                    плетут интриги и готовы вонзить нож в спину, есть место и благородству, состраданию и любви. Между тем никто не замечает пробуждение тьмы из легенд далеко на Севере — и лишь Стена защищает живых к югу от нее.
+                </div>
+
+                <input class="bg-blue-500 text-white rounded-lg px-2" type="button" value="Подробнее">
+            </div>
+        </div>
+
+        <div class="grid grid-col-1 sm:grid-cols-4 p-2">
+            <div class="text-center">
+                <img class="w-full h-full" src="images/img3.jpeg" alt="img">
+            </div>
+
+            <div class="sm:col-span-3 p-2">
+                <div class="font-bold text-xl">
+                    Сверхъестественное
+                </div>
+
+                <div class="my-2">
+                    Сериал рассказывает о приключениях братьев Сэма и Дина Винчестеров, которые путешествуют по Соединённым Штатам на чёрном автомобиле Chevrolet Impala 1967 года, 
+                    расследуют паранормальные явления, многие из которых основаны на американских городских легендах и фольклоре, и сражаются с порождениями зла, такими как демоны и призраки.
+                </div>
+
+                <input class="bg-blue-500 text-white rounded-lg px-2" type="button" value="Подробнее">
+            </div>
+        </div>
+
+        <div class="grid grid-col-1 sm:grid-cols-4 p-2">
+            <div class="text-center">
+                <img class="w-full h-full" src="images/img4.jpeg" alt="img">
+            </div>
+
+            <div class="sm:col-span-3 p-2">
+                <div class="font-bold text-xl">
+                    Голяк
+                </div>
+
+                <div class="my-2">
+                    «Голяк» (ориг. Brassic) — британский криминально-комедийный сериал о компании закадычных друзей из провинциального городка, которые зарабатывают на жизнь мелкими кражами и абсурдными аферами.
+                </div>
+
+                <input class="bg-blue-500 text-white rounded-lg px-2" type="button" value="Подробнее">
+            </div>
+        </div>
+
+    </div>
+
+    <footer class="text-center">
+        Каторкин Арсений Владимирович, Б9124-09.03.04, 6 подгруппа
+    </footer>
+</body>
+
+</html>
